@@ -12,7 +12,7 @@ POOL="de.zephyr.herominers.com:1123"
 # GitHub Kullanıcı Adın
 GITHUB_USER="tosunhalil924-lang"
 # Repoların Sıralı Listesi (Diziler 0'dan başlar, ID-1 yapacağız)
-REPOS=("Atlas-Core-System" "Helios-Data-Stream" "Icarus-Sync-Node" "Hermes-Relay-Point" "Ares-Flow-Control" "Zeus-Buffer-Cloud" "Apollo-Logic-Vault" "Athena-Task-Manager")
+REPOS=("Atlas-Core-System" "Helios-Data-Stream" "Icarus-Sync-Node" "Hermes-Relay-Pointler" "Ares-Flow-Control" "Zeus-Buffer-Cloud" "Apollo-Logic-Vault" "Athena-Task-Babala")
 
 echo "### SİSTEM BAŞLATILIYOR: ID $CURRENT_ID ###"
 
